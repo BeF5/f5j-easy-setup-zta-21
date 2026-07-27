@@ -64,9 +64,9 @@ VPEの設定
    :scale: 20%
    :align: center
 
-SearchFilterに入力した「sAMAccountName」は、Active Directoryで定義されている、ユーザ名の変数です。この変数にAPMにログインしたときのユーザ名 (例: test1001)を代入して、AD Queryを実施するという定義です。
+SearchFilterに入力した「sAMAccountName」は、Active Directoryで定義されている、ユーザ名の変数です。この変数にZero Trust Accessにログインしたときのユーザ名 (例: test1001)を代入して、AD Queryを実施するという定義です。
 
-APMにログインしたときのユーザ名は、セッション変数:「session.logon.last.username」の値として格納されていますので、「=%{session.logon.last.username}」で代入を行います。
+Zero Trust Accessにログインしたときのユーザ名は、セッション変数:「session.logon.last.username」の値として格納されていますので、「=%{session.logon.last.username}」で代入を行います。
 
 
 - 「Branch」タブで、「Change」をクリックします。
@@ -168,9 +168,9 @@ APMにログインしたときのユーザ名は、セッション変数:「sess
 クライアントからのアクセス
 --------------------------------------
 
-- クライアントPCから、CorpA-Groupに属するユーザ: "test1001"で、APMのVirtual Serverへアクセスします。
+- クライアントPCから、CorpA-Groupに属するユーザ: "test1001"で、Zero Trust AccessのVirtual Serverへアクセスします。
 - アクセス完了後、10.1.20.201のSSH (Port 22)へのアクセスだけがRejectされることを確認します。
-- クライアントPCから、CorpB-Groupに属するユーザ: "test1002"で、APMのVirtual Serverへアクセスします。
+- クライアントPCから、CorpB-Groupに属するユーザ: "test1002"で、Zero Trust AccessのVirtual Serverへアクセスします。
 - CorpB-GroupにはACLが割り当てられていないので、すべてのアクセスが通過する (=何もRejectされない)ことを確認します。
 
 [ご参考] AD Queryがうまく行かない場合: AAA設定の変更

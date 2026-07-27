@@ -55,7 +55,7 @@
    :scale: 20%
    :align: center
 
-- プロビジョニング画面がでますので、「LTM」のチェックを外して「APM」にチェックを入れます。「Next」ボタンを押すと再起動の確認がでるのでOKを押します。
+- プロビジョニング画面がでますので、「Local Traffic (LTM)」のチェックを外して「Access Policy (APM)」にチェックを入れます。「Next」ボタンを押すと再起動の確認がでるのでOKを押します。
 
 .. figure:: images/mod3-3-8.png
    :scale: 20%

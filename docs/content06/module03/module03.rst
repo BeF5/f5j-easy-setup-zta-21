@@ -76,7 +76,7 @@ OU単位にACLを適用するために、VPEの設定を変更します。
    :scale: 20%
    :align: center
 
-「mcget」コマンド: このコマンドによって、BIG-IP APMのセッション変数 (Session Variable)に取り込まれた値を取り出します。この構文によって、セッション変数: "session.ssl.cert.subject"の値に" OU=Systems Engineer "が含まれているかどうかを確認します。確認結果がOKであれば次のボックスへ進みます。
+「mcget」コマンド: このコマンドによって、BIG-IP Zero Trust Accessのセッション変数 (Session Variable)に取り込まれた値を取り出します。この構文によって、セッション変数: "session.ssl.cert.subject"の値に" OU=Systems Engineer "が含まれているかどうかを確認します。確認結果がOKであれば次のボックスへ進みます。
 
 - 「Name」を分かりやすいものに変更し、「Save」ボタンを押します。
 
@@ -141,5 +141,5 @@ OU単位にACLを適用するために、VPEの設定を変更します。
 クライアントからのアクセス
 --------------------------------------
 
-- OU=Systems Engnieerのクライアント証明書を持つクライアントPCから、APMのVSへアクセスします。
+- OU=Systems Engnieerのクライアント証明書を持つクライアントPCから、Zero Trust AccessのVSへアクセスします。
 - アクセス完了後、10.1.20.201のSSH (Port 22)へのアクセスだけがRejectされ、http (Port 80)にはアクセスできることを確認します。

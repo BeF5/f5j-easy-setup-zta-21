@@ -164,11 +164,11 @@ VPE (Visual Policy Editor)の設定
 クライアントからのアクセス
 --------------------------------------
 
-- クライアントPCのWebブラウザから、APM Virtual Serverへアクセスします。
+- クライアントPCのWebブラウザから、Zero Trust Access Virtual Serverへアクセスします。
 - クライアント証明書の選択画面が出たら、該当する証明書をクリックします。
 
 .. figure:: images/mod6-1-4.png
    :scale: 20%
    :align: center
 
-- ユーザ名とパスワードを入力し、APMへのアクセス (SSL-VPN接続)が完了することを確認します。 (:doc:`../../content05/module02/module02` を参照。)
+- ユーザ名とパスワードを入力し、Zero Trust Accessへのアクセス (SSL-VPN接続)が完了することを確認します。 (:doc:`../../content05/module02/module02` を参照。)

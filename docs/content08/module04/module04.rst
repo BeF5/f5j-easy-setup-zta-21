@@ -1,7 +1,7 @@
 Virtual Serverの設定と確認
 ======================================
 
-APM用Virtual Serverの設定
+Zero Trust Access用Virtual Serverの設定
 ----------------------------------
 
 「Local Traffic」 → 「Virtual Servers」 を選択します。右上の「Create」ボタンを押すと以下の画面が現れます。以下のように設定します。
@@ -25,7 +25,7 @@ APM用Virtual Serverの設定
 リダイレクト用Virtual Serverの設定
 ----------------------------------
 
-HTTP (80)でアクセスしても、APM用Virtual Server (HTTPS (443))へリダイレクトされるように、リダイレクト用のVirtual Serverを新規に設定します。
+HTTP (80)でアクセスしても、Zero Trust Access用Virtual Server (HTTPS (443))へリダイレクトされるように、リダイレクト用のVirtual Serverを新規に設定します。
 
 .. figure:: images/mod8-4-2-1.png
    :scale: 20%

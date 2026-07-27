@@ -63,9 +63,9 @@ Deviceの設定
    :align: center
 
 .. note::
-   APMの冗長の詳細に関しては、以下のKBを参考にして下さい。
+   Zero Trust Accessの冗長の詳細に関しては、以下のKBを参考にして下さい。
    
-   | K15503: BIG-IP APM HA considerations
+   | K15503: BIG-IP Zero Trust Access HA considerations
    | https://support.f5.com/csp/article/K15503
 
 

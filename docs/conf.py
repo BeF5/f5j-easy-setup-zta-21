@@ -17,7 +17,7 @@
 
 # -- Project information -----------------------------------------------------
 
-project = 'APM v17.5 セットアップガイド'
+project = 'Zero Trust Access v17.5 セットアップガイド'
 copyright = '2025, F5ネットワークスジャパン合同会社'
 author = 'F5ネットワークスジャパン合同会社'
 
