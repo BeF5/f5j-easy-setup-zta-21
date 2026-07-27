@@ -1,10 +1,10 @@
 .. You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-BIG-IP Zero Trust Access (ZTA) v21.1 ネットワークアクセス 簡単セットアップガイド 初級&中級編
+BIG-IP Zero Trust Access v21.1 ネットワークアクセス 簡単セットアップガイド 初級&中級編
 ============================================================================================
 
-本ドキュメントでは、BIG-IP Zero Trust Access (ZTA)の設定方法について解説します。
+本ドキュメントでは、BIG-IP Zero Trust Accessの設定方法について解説します。
 
 はじめに
 --------------------------------
@@ -13,7 +13,7 @@ F5のオフィシャルなドキュメントはこちらにございます。
 
 - MyF5: https://my.f5.com/
 - F5 Cloud Docs: https://clouddocs.f5.com/
-- F5 DevCentral（コミュニティ）: https://community.f5.com/
+- F5 DevCentral (コミュニティ): https://community.f5.com/
 
 
 コンテンツ
