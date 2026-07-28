@@ -1,8 +1,10 @@
 ================================================
-IPsec VPN
+[新機能] IPsec VPN
 ================================================
 
-ウィザードを利用せずにZero Trust Accessオブジェクトを1つずつ設定して、ウィザード設定と同等の状態にする方法を示します。
+TMOS v21.1ではWindows Edge ClientまたはmacOS版F5 Accessを使用することで、クライアントはBIG-IPへのIPsecトンネルを確立し、バックエンドネットワークに安全にアクセスできる機能を実装しました。
+
+https://techdocs.f5.com/en-us/edge-client-7-2-7/big-ip-access-policy-manager-edge-client-and-application-configuration-7-2-7/access-ipsec.html
 
 
 .. toctree::
