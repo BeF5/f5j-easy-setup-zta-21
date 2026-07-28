@@ -18,7 +18,7 @@
 # -- Project information -----------------------------------------------------
 
 project = 'Zero Trust Access v21.1 セットアップガイド'
-copyright = '2025, F5ネットワークスジャパン合同会社'
+copyright = '2026, F5ネットワークスジャパン合同会社'
 author = 'F5ネットワークスジャパン合同会社'
 
 
