@@ -2,10 +2,10 @@ IPsec VPNへの設定変更
 ======================================
 
 既存のConnectivity Profileに設定されているSSL-VPNの設定をIPsecに変更します。
-Connectivity Profile内の「VPN Profile type」を「SSL」から「IPsec」に変更することで、SSL-VPNからIPsecに変換できます。
-https://techdocs.f5.com/en-us/edge-client-7-2-7/big-ip-access-policy-manager-edge-client-and-application-configuration-7-2-7/access-ipsec.html
 
-note::
+Connectivity Profile内の「VPN Profile type」を「SSL」から「IPsec」に変更することで、SSL-VPNからIPsecに変換できます。
+
+.. note::
    既存の接続プロファイルをIPsecからSSL-VPNに変換することはサポートされておらず、新しいプロファイルを作成する必要があります。
 
 
