@@ -17,7 +17,11 @@
 
 # -- Project information -----------------------------------------------------
 
+<<<<<<< HEAD
 project = 'Zero Trust Access v17.5 セットアップガイド'
+=======
+project = 'Zero Trust Access v21.1 セットアップガイド'
+>>>>>>> d17856ccd185cc3e182f08cd1a8d2d52b35bf2af
 copyright = '2026, F5ネットワークスジャパン合同会社'
 author = 'F5ネットワークスジャパン合同会社'
 
