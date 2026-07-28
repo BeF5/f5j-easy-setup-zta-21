@@ -20,7 +20,7 @@
 | リモートデスクトップ接続したPCのデスクトップ上にある、以下のフォルダを開いてください。
 
 .. figure:: images/mod5-4-1-2.png
-   :scale: 100%
+   :scale: 70%
    :align: center
 
 このフォルダ内の以下のファイルを利用します。
@@ -34,26 +34,26 @@
 - クライアントPCのWebブラウザ (例: Chrome)へインポートします。Chromeの設定画面で、「プライバシーとセキュリティ > セキュリティ > 証明書の管理」を選択します。
 
 .. figure:: images/mod5-4-1-3.png
-   :scale: 20%
+   :scale: 50%
    :align: center
 
 - 「Windows からインポートした証明書を管理する」を選択します。
 
 .. figure:: images/mod5-4-1-3-1.png
-   :scale: 20%
+   :scale: 50%
    :align: center
 
 
 - 「信頼されたルート証明機関」タブを選択し、「インポート」ボタンを押して下ださい。
 
 .. figure:: images/mod5-4-1-4.png
-   :scale: 50%
+   :scale: 20%
    :align: center
 
 - 「次へ」を押して下さい。
 
 .. figure:: images/mod5-4-1-5.png
-   :scale: 50%
+   :scale: 20%
    :align: center
 
 - インポートするファイルとして、認証局の証明書 (cacert.pem)を選び、「次へ」を押してください。
