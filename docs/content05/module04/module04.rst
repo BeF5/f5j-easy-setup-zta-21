@@ -47,13 +47,13 @@
 - 「信頼されたルート証明機関」タブを選択し、「インポート」ボタンを押して下ださい。
 
 .. figure:: images/mod5-4-1-4.png
-   :scale: 20%
+   :scale: 50%
    :align: center
 
 - 「次へ」を押して下さい。
 
 .. figure:: images/mod5-4-1-5.png
-   :scale: 20%
+   :scale: 50%
    :align: center
 
 - インポートするファイルとして、認証局の証明書 (cacert.pem)を選び、「次へ」を押してください。
