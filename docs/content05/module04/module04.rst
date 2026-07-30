@@ -37,6 +37,7 @@
    :scale: 50%
    :align: center
 
+
 - 「Windows からインポートした証明書を管理する」を選択します。
 
 .. figure:: images/mod5-4-1-3-1.png

@@ -11,9 +11,9 @@ F5 BIG-IP Zero Trust Access v21.1 ネットワークアクセス 簡単セット
 このページでは、これらのオフィシャルなドキュメントの補足となる資料や複数の機能を組合せてソリューションを実現する方法をご紹介いたします。
 F5のオフィシャルなドキュメントはこちらにございます。
 
-- MyF5: https://my.f5.com/
+- MyF5: https://my.f5.com/manage/s/
 - F5 Cloud Docs: https://clouddocs.f5.com/
-- F5 DevCentral（コミュニティ）: https://devcentral.f5.com/
+- F5 DevCentral（コミュニティ）: https://community.f5.com/
 
 
 その他参考リンク
