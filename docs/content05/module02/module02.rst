@@ -18,7 +18,7 @@ WindowsのWebブラウザからのアクセス
 - BIG-IPが持つデフォルトのサーバ証明書は、正式な認証局で取得したものではないため、クライアントPCのWebブラウザでVirtual Serverへアクセスすると以下のような警告が出ます。「詳細設定」→「10.1.10.60にアクセスする (安全ではありません)」を選択してアクセスします。
 
 .. figure:: images/mod5-2-1-1.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - 認証フォーム画面が現れますので、Active Directoryに登録されているユーザ名とパスワードを入力します。(:doc:`../../content02/module02/module02` を参照。)

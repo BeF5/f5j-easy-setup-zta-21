@@ -37,6 +37,13 @@
    :scale: 20%
    :align: center
 
+- 「Windows からインポートした証明書を管理する」を選択します。
+
+.. figure:: images/mod6-1-2-1-1.png
+   :scale: 50%
+   :align: center
+
+
 - 個人タブを選択して「インポート」ボタンを押します。
 
 .. figure:: images/mod6-1-2-2.png
