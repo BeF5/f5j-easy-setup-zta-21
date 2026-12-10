@@ -30,33 +30,33 @@ WindowsのWebブラウザからのアクセス
 - 初回アクセス時には、SSL-VPNクライアント用のクライアントコンポーネントをインストールする必要があります。ダウンロードボタンを押して、実行します。 (インストールには管理者権限が必要となります。) インストールが完了後、”ここをクリックしてください。”をクリックします。
 
 .. figure:: images/mod5-2-1-3-1.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 .. figure:: images/mod5-2-1-3-2.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - 「F5 VPNを開く」を選択して、ブラウザの信頼済みサイトのセキュリティ警告を許可します。
 
 .. figure:: images/mod5-2-1-4.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 .. figure:: images/mod5-2-1-5.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - BIG-IPが持つデフォルトのサーバ証明書が、正式な認証局で取得したものではない事を示す警告が再度表示されるため、「はい」を選択します。
 
 .. figure:: images/mod5-2-1-6.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - 再度証明書の警告メッセージが表示されますので「はい」を選択します。
 
 .. figure:: images/mod5-2-1-8.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - F5 Networks Networks Access Helperの利用を許可します。 (Windowsのユーザアカウント制御の設定によって表示の有無が変わります。)
@@ -72,7 +72,7 @@ WindowsのWebブラウザからのアクセス
    :align: center
 
 .. figure:: images/mod5-2-1-11.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - Webブラウザから、以下の社内ネットワークのWebサーバへ直接通信ができることを確認します。また、下記IPアドレスにSSH接続 (ポート22番)できることを確認します。
