@@ -57,7 +57,7 @@ Certificate Authority Profileの設定
 - Certificate Authority Profile内の「Trusted Certificate Authority」にマシン証明書を署名したCA証明書を指定します。
 
 .. figure:: images/mod9-1-3-1-2.png
-   :scale: 100%
+   :scale: 70%
    :align: center
 
 
