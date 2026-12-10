@@ -29,11 +29,15 @@ WindowsのWebブラウザからのアクセス
 
 - 初回アクセス時には、SSL-VPNクライアント用のクライアントコンポーネントをインストールする必要があります。ダウンロードボタンを押して、実行します。 (インストールには管理者権限が必要となります。) インストールが完了後、”ここをクリックしてください。”をクリックします。
 
-.. figure:: images/mod5-2-1-3.png
+.. figure:: images/mod5-2-1-3-1.png
    :scale: 20%
    :align: center
 
-- 「F5 Network VPNを開く」を選択して、ブラウザの信頼済みサイトのセキュリティ警告を許可します。
+.. figure:: images/mod5-2-1-3-2.png
+   :scale: 20%
+   :align: center
+
+- 「F5 VPNを開く」を選択して、ブラウザの信頼済みサイトのセキュリティ警告を許可します。
 
 .. figure:: images/mod5-2-1-4.png
    :scale: 20%
@@ -46,12 +50,6 @@ WindowsのWebブラウザからのアクセス
 - BIG-IPが持つデフォルトのサーバ証明書が、正式な認証局で取得したものではない事を示す警告が再度表示されるため、「はい」を選択します。
 
 .. figure:: images/mod5-2-1-6.png
-   :scale: 20%
-   :align: center
-
-- F5 Networksコンポーネントインストーラの利用を許可します。 (Windowsのユーザアカウント制御の設定によって、表示の有無が変わります。)
-
-.. figure:: images/mod5-2-1-7.png
    :scale: 20%
    :align: center
 
