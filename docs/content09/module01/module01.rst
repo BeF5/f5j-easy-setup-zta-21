@@ -12,7 +12,7 @@ Connectivity Profile内の「VPN Profile type」を「SSL」から「IPsec」に
 事前設定
 --------------------------------------
 
-VPEの設定を以下のようにWizardで設定した際の状態に戻してください。
+VPEの設定を以下のように、4-1でWizardで設定した際の状態に戻してください。
 
 .. figure:: images/mod9-1-1.png
    :scale: 100%
@@ -26,13 +26,13 @@ Wizardで設定したSSL-VPNの設定をIPsecに変更いたします。Windows 
 
 - Wizardで作成したConnectivity Profileを変更します。
 
-.. figure:: images/mod9-2-1.png
-   :scale: 100%
+.. figure:: images/mod9-1-2-1.png
+   :scale: 70%
    :align: center
 
 - VPN Profile Typeを「SSL」から「IPsec」に変更します。
 
-.. figure:: images/mod9-2-2.png
+.. figure:: images/mod9-1-2-2.png
    :scale: 100%
    :align: center
 
@@ -50,13 +50,13 @@ Certificate Authority Profileの設定
 
 - Certificate Authority Profileを作成します。
 
-.. figure:: images/mod9-3-1-1.png
-   :scale: 100%
+.. figure:: images/mod9-1-3-1-1.png
+   :scale: 70%
    :align: center
 
 - Certificate Authority Profile内の「Trusted Certificate Authority」にマシン証明書を署名したCA証明書を指定します。
 
-.. figure:: images/mod9-3-1-2.png
+.. figure:: images/mod9-1-3-1-2.png
    :scale: 100%
    :align: center
 
@@ -68,31 +68,36 @@ VPEでマシン証明書認証の設定をします。
 
 - Access ProfileのVPEを変更します。IPsec VPNに必要な「Machine Cert Auth」を追加します。
 
-.. figure:: images/mod9-3-2-1.png
+.. figure:: images/mod9-1-3-2-1.png
    :scale: 100%
    :align: center
 
 - 以下のように「Macine Cert Auth」を追加します。
 
-.. figure:: images/mod9-3-2-2.png
+.. figure:: images/mod9-1-3-2-2.png
    :scale: 100%
    :align: center
 
 - 追加した「Machine Cert Auth」の設定を変更します。
 
-.. figure:: images/mod9-3-2-3.png
+.. figure:: images/mod9-1-3-2-3.png
    :scale: 100%
    :align: center
 
    - 「CA Profile」に先程設定したCertificate Authority Profileを指定します。
 
-.. figure:: images/mod9-3-2-4.png
+.. figure:: images/mod9-1-3-2-4.png
    :scale: 100%
    :align: center
 
 - 設定を適用します。
 
-.. figure:: images/mod9-3-2-5.png
+.. figure:: images/mod9-1-3-2-5.png
    :scale: 100%
    :align: center
-   
+
+
+Access IPsecの設定変更
+--------------------------------------
+
+接続端
