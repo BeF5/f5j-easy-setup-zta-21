@@ -43,6 +43,7 @@ WindowsのWebブラウザからのアクセス
    :scale: 100%
    :align: center
 
+
 .. figure:: images/mod5-2-1-5.png
    :scale: 100%
    :align: center
@@ -59,17 +60,20 @@ WindowsのWebブラウザからのアクセス
    :scale: 100%
    :align: center
 
+
 - F5 Networks Networks Access Helperの利用を許可します。 (Windowsのユーザアカウント制御の設定によって表示の有無が変わります。)
 
 .. figure:: images/mod5-2-1-9.png
    :scale: 20%
    :align: center
 
+
 - 認証完了後、以下の画面が表示され、タスクバーにF5 Helper Applicationのアイコンが表示されます。
 
 .. figure:: images/mod5-2-1-10.png
    :scale: 70%
    :align: center
+   
 
 .. figure:: images/mod5-2-1-11.png
    :scale: 100%
