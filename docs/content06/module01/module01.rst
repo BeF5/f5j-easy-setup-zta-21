@@ -128,8 +128,14 @@ Client SSL Profileの設定
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 「SSLサーバ証明書の設定」で生成した、Client SSL Profileを編集します。「Local Traffic」 → 「Profile」 → 「SSL」 → 「Client」で、該当するProfileをクリックすると、以下の画面が現れます。以下の通り設定します。
+TMOS v21ではClient SSL Profile作成時にデフォルトでTLS1.3が有効化されます。ただしAPMのOn-Demand Certificate AuthenticationはTLS1.3では動作しないため、以下の設定のように「No TLSv1.3」を「Enabled Options」に設定してください。
+https://my.f5.com/manage/s/article/K03073775
 
-.. figure:: images/mod6-1-3-2.png
+.. figure:: images/mod6-1-3-2-1.png
+   :scale: 30%
+   :align: center
+
+.. figure:: images/mod6-1-3-2-2.png
    :scale: 30%
    :align: center
 
