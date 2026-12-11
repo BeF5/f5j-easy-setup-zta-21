@@ -1,4 +1,4 @@
-クライアントへのマシン証明書証明書認証の設定
+Windows11へのマシン証明書証明書認証の設定
 ======================================
 
 IPsec VPNに変更するにあたりマシン証明書証明書をクライアントにインストールします。
@@ -10,22 +10,16 @@ https://techdocs.f5.com/en-us/edge-client-7-2-7/big-ip-access-policy-manager-edg
 IPsec authentication supports only machine certificate authentication, requiring the machine certificate agent to be configured within the access policy. Without the configured machine certificate agent, IPsec will fail to establish a connection. For more information, refer to BIG-IP Zero Trust Access: Visual Policy Editor.
 
 
-クライアント証明書の発行
+マシン証明書のインストール
 --------------------------------------
 
-クライアント証明書認証の設定を行うためには、以下2つの証明書が必要です。
+.. note::
+   本手順書ではマシン証明書のWindows11へのインストール手順は完了しております。
 
-| 1. 認証局の証明書: BIG-IP側で利用します。
-| 2. クライアント証明書: クライアントPC側で利用します。
 
-クライアント証明書の発行には、大きく以下2つの方法があります。
 
-| a) 商用の認証局 (Verisign、CyberTrust等)から発行してもらう
-| b) 独自の認証局 (例: OpenSSLの利用)を建てて、発行する
 
-本ガイドでは、b)の方法: OpenSSLを使って独自の認証局を建てて、クライアント証明書を発行したものを利用します。リモートデスクトップ接続したPCのデスクトップ上にある、以下のフォルダを開いてください。
-
-.. figure:: images/mod6-1-1.png
+.. figure:: images/mod9-2-1.png
    :scale: 100%
    :align: center
 
