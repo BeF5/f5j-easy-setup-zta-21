@@ -53,14 +53,15 @@ Certificate Authority Profileの設定
 - Certificate Authority Profileを作成します。
 
 .. figure:: images/mod9-1-3-1-1.png
-   :scale: 50%
+   :scale: 40%
    :align: center
 
 - Certificate Authority Profile内の「Trusted Certificate Authority」にマシン証明書を署名したCA証明書を指定します。
 
 .. figure:: images/mod9-1-3-1-2.png
-   :scale: 50%
+   :scale: 40%
    :align: center
+
 
 
 マシン証明書認証の設定
@@ -107,7 +108,7 @@ IKEv2トンネル確立時には Client SSL Profile ではなく本ポリシー�
 - 「Network > Access IPsec > Access IPsec Policies」から自動生成されているポリシーがあることを確認して、クリックしてください。
 
 .. figure:: images/mod9-1-4-1.png
-   :scale: 100%
+   :scale: 50%
    :align: center
 
 - 「IKE Phase-1 Configuration」内の「Certificate」と「Key」を以前設定したサーバ証明書とキーに設定変更してください。
@@ -115,3 +116,5 @@ IKEv2トンネル確立時には Client SSL Profile ではなく本ポリシー�
 .. figure:: images/mod9-1-4-2.png
    :scale: 100%
    :align: center
+
+   
