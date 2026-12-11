@@ -17,6 +17,7 @@ Connectivity Profile内の「VPN Profile type」を「SSL」から「IPsec」に
 .. figure:: images/mod9-1-1.png
    :scale: 100%
    :align: center
+   
 
 
 - またWindows 11に入れたクライアント証明書も削除してください。
@@ -33,11 +34,13 @@ Wizardで設定したSSL-VPNの設定をIPsecに変更いたします。Windows 
    :scale: 50%
    :align: center
 
+
 - VPN Profile Typeを「SSL」から「IPsec」に変更します。
 
 .. figure:: images/mod9-1-2-2.png
    :scale: 100%
    :align: center
+
 
 
 
@@ -57,11 +60,13 @@ Certificate Authority Profileの設定
    :scale: 40%
    :align: center
 
+
 - Certificate Authority Profile内の「Trusted Certificate Authority」にマシン証明書を署名したCA証明書を指定します。
 
 .. figure:: images/mod9-1-3-1-2.png
    :scale: 40%
    :align: center
+
 
 
 
@@ -76,11 +81,13 @@ VPEでマシン証明書認証の設定をします。
    :scale: 100%
    :align: center
 
+
 - 以下のように「Macine Cert Auth」を追加します。
 
 .. figure:: images/mod9-1-3-2-2.png
    :scale: 100%
    :align: center
+   
 
 - 追加した「Machine Cert Auth」の設定を変更します。
 
@@ -88,11 +95,13 @@ VPEでマシン証明書認証の設定をします。
    :scale: 100%
    :align: center
 
+
    - 「CA Profile」に先程設定したCertificate Authority Profileを指定します。
 
 .. figure:: images/mod9-1-3-2-4.png
    :scale: 100%
    :align: center
+   
 
 - 設定を適用します。
 
@@ -117,5 +126,5 @@ IKEv2トンネル確立時には Client SSL Profile ではなく本ポリシー�
 .. figure:: images/mod9-1-4-2.png
    :scale: 100%
    :align: center
-   
+
 
