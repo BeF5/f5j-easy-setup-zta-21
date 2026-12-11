@@ -6,7 +6,7 @@ IPsec VPNに変更するにあたりマシン証明書証明書をクライア�
 .. note::
    マニュアルからの抜粋：
    https://techdocs.f5.com/en-us/edge-client-7-2-7/big-ip-access-policy-manager-edge-client-and-application-configuration-7-2-7/access-ipsec.html
-   IPsec authentication supports only machine certificate authentication, requiring the machine certificate agent to be configured within the access policy. Without the configured machine certificate agent, IPsec will fail to establish a connection. For more information, refer to BIG-IP Zero Trust Access: Visual Policy Editor.
+   IPsec authentication supports only machine certificate authentication, requiring the machine certificate agent to be configured within the access policy. Without the configured machine certificate agent, IPsec will fail to establish a connection.
 
 
 マシン証明書のインストール
