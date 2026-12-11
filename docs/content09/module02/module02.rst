@@ -26,7 +26,7 @@ Windows11で `Win + R` キーを押し、 `certlm.msc` と入力して Enter を
 「証明書 - ローカルコンピュータ > 個人 > 証明書」に「PC001.abc-company.com」の証明書が入っていることを確認してください。
 
 .. figure:: images/mod9-2-1-2.png
-   :scale: 50%
+   :scale: 40%
    :align: center
 
 
@@ -36,12 +36,42 @@ Windows11からリモートアクセス
 Chromeを使い、https://www.abc-company.comにアクセスします。アクセスするとマシン証明書を検証するかの表示が出ますので、「検査の開始」を押します。
 
 .. figure:: images/mod9-2-2-1.png
-   :scale: 50%
+   :scale: 30%
    :align: center
-
+   
 
 「F5 Endpoint Inspectorを開く」を押します。
 
 .. figure:: images/mod9-2-2-2.png
-   :scale: 50%
+   :scale: 30%
    :align: center
+   
+
+ユーザー名/パスワード入力後、VPN開始のポップアップが表示されますので「Start」をクリックします。
+
+.. figure:: images/mod9-2-2-3.png
+   :scale: 30%
+   :align: center
+   
+
+「F5 VPNを開く」をクリックします。
+
+.. figure:: images/mod9-2-2-4.png
+   :scale: 30%
+   :align: center
+   
+接続されると以下の状態になり、プロトコルも「IPsec/IKEv2」になっていることがわかります。
+
+.. figure:: images/mod9-2-2-5.png
+   :scale: 30%
+   :align: center
+   
+
+IPsecが繋がっている状態で、Chromeのブックマークバーにある「PEOLD WEB Server 1」と「PEOLD WEB Server 2」をクリックすると、アクセスできることがわかります。
+
+.. figure:: images/mod9-2-2-6.png
+   :scale: 30%
+   :align: center
+   
+
+
