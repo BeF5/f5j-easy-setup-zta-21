@@ -38,7 +38,7 @@ Windows11からリモートアクセス
 - Chromeで `https://www.abc-company.com` にアクセスします。アクセスするとマシン証明書を検証するかの表示が出ますので、「検査の開始」を押します。
 
 .. figure:: images/mod9-2-2-1.png
-   :scale: 80%
+   :scale: 70%
    :align: center
    
 
@@ -52,7 +52,7 @@ Windows11からリモートアクセス
 - ユーザー名/パスワード入力後、VPN開始のポップアップが表示されますので「Start」をクリックします。
 
 .. figure:: images/mod9-2-2-3.png
-   :scale: 80%
+   :scale: 70%
    :align: center
    
 
@@ -65,13 +65,13 @@ Windows11からリモートアクセス
 - 接続されると以下の状態になり、プロトコルも「IPsec/IKEv2」になっていることがわかります。
 
 .. figure:: images/mod9-2-2-5.png
-   :scale: 80%
+   :scale: 60%
    :align: center
    
 
 - IPsecが繋がっている状態で、Chromeのブックマークバーにある「PEOLD WEB Server 1」と「PEOLD WEB Server 2」をクリックすると、アクセスできることがわかります。
 
 .. figure:: images/mod9-2-2-6.png
-   :scale: 80%
+   :scale: 50%
    :align: center
    
