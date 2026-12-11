@@ -50,14 +50,14 @@ Chromeを使い、https://www.abc-company.comにアクセスします。アク�
 ユーザー名/パスワード入力後、VPN開始のポップアップが表示されますので「Start」をクリックします。
 
 .. figure:: images/mod9-2-2-3.png
-   :scale: 30%
+   :scale: 80%
    :align: center
    
 
 「F5 VPNを開く」をクリックします。
 
 .. figure:: images/mod9-2-2-4.png
-   :scale: 30%
+   :scale: 80%
    :align: center
    
 接続されると以下の状態になり、プロトコルも「IPsec/IKEv2」になっていることがわかります。
@@ -73,5 +73,3 @@ IPsecが繋がっている状態で、Chromeのブックマークバーにある
    :scale: 30%
    :align: center
    
-
-
