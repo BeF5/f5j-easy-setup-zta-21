@@ -65,7 +65,7 @@ Windows11からリモートアクセス
 - 接続されると以下の状態になり、プロトコルも「IPsec/IKEv2」になっていることがわかります。
 
 .. figure:: images/mod9-2-2-5.png
-   :scale: 60%
+   :scale: 50%
    :align: center
    
 
