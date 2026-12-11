@@ -30,7 +30,7 @@ Wizardで設定したSSL-VPNの設定をIPsecに変更いたします。Windows 
 - Wizardで作成したConnectivity Profileを変更します。
 
 .. figure:: images/mod9-1-2-1.png
-   :scale: 70%
+   :scale: 50%
    :align: center
 
 - VPN Profile Typeを「SSL」から「IPsec」に変更します。
@@ -117,4 +117,5 @@ IKEv2トンネル確立時には Client SSL Profile ではなく本ポリシー�
 .. figure:: images/mod9-1-4-2.png
    :scale: 100%
    :align: center
+   
 
