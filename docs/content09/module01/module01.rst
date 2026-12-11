@@ -12,11 +12,13 @@ Connectivity Profile内の「VPN Profile type」を「SSL」から「IPsec」に
 事前設定
 --------------------------------------
 
-VPEの設定を以下のように、4-1でWizardで設定した際の状態に戻してください。
+- VPEの設定を以下のように、4-1でWizardで設定した際の状態に戻してください。
 
 .. figure:: images/mod9-1-1.png
    :scale: 100%
    :align: center
+
+- またWindows 11に入れたクライアント証明書も削除してください。
 
 
 SSL-VPNからIPsec VPNへの変更
@@ -51,13 +53,13 @@ Certificate Authority Profileの設定
 - Certificate Authority Profileを作成します。
 
 .. figure:: images/mod9-1-3-1-1.png
-   :scale: 70%
+   :scale: 50%
    :align: center
 
 - Certificate Authority Profile内の「Trusted Certificate Authority」にマシン証明書を署名したCA証明書を指定します。
 
 .. figure:: images/mod9-1-3-1-2.png
-   :scale: 70%
+   :scale: 50%
    :align: center
 
 
@@ -97,7 +99,19 @@ VPEでマシン証明書認証の設定をします。
    :align: center
 
 
-Access IPsecの設定変更
+Access IPsec Policiesの証明書変更
 --------------------------------------
 
-接続端
+IKEv2トンネル確立時には Client SSL Profile ではなく本ポリシーの証明書が提示されるため、初期値(default)のままだとクライアントOS側で自己署名証明書による検証エラーとなり接続が拒否されます。 正規のVPN接続先であることをクライアントOSに証明するため、信頼されたCAが発行し接続先名のSANおよびサーバー認証属性を持つサーバ証明書・秘密鍵へ変更します。
+
+- 「Network > Access IPsec > Access IPsec Policies」から自動生成されているポリシーがあることを確認して、クリックしてください。
+
+.. figure:: images/mod9-1-4-1.png
+   :scale: 100%
+   :align: center
+
+- 「IKE Phase-1 Configuration」内の「Certificate」と「Key」を以前設定したサーバ証明書とキーに設定変更してください。
+
+.. figure:: images/mod9-1-4-2.png
+   :scale: 100%
+   :align: center
