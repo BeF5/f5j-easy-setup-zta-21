@@ -21,6 +21,7 @@ Windows11で `Win + R` キーを押し、 `certlm.msc` と入力して Enter を
 .. figure:: images/mod9-2-1-1.png
    :scale: 70%
    :align: center
+      
 
 
 「証明書 - ローカルコンピュータ > 個人 > 証明書」に「PC001.abc-company.com」の証明書が入っていることを確認してください。
@@ -28,6 +29,7 @@ Windows11で `Win + R` キーを押し、 `certlm.msc` と入力して Enter を
 .. figure:: images/mod9-2-1-2.png
    :scale: 40%
    :align: center
+
 
 
 Windows11からリモートアクセス
