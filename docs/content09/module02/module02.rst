@@ -16,7 +16,7 @@ IPsec authentication supports only machine certificate authentication, requiring
    本手順書ではマシン証明書のWindows11へのインストール手順は完了しております。
 
 
-Windows11で「Win + R」キーを押し、「certlm.msc」と入力して Enter を押します。
+Windows11で `Win + R` キーを押し、 `certlm.msc` と入力して Enter を押します。
 
 .. figure:: images/mod9-2-1-1.png
    :scale: 70%
