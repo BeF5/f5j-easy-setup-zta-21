@@ -18,6 +18,7 @@ Connectivity Profile内の「VPN Profile type」を「SSL」から「IPsec」に
    :scale: 100%
    :align: center
 
+
 - またWindows 11に入れたクライアント証明書も削除してください。
 
 
@@ -48,7 +49,7 @@ Wizardで設定したSSL-VPNの設定をIPsecに変更いたします。Windows 
 Certificate Authority Profileの設定
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-マシン証明書を発行した認証局（CA）を信頼先として定義し、APMが証明書の署名検証や失効確認を行うための基準となるプロファイル設定です。 事前にインポートしたCA証明書を Local Traffic > Profiles > SSL > Certificate Authority で割り当てて作成し、VPEの Machine Cert Auth エージェントに紐付けます。
+マシン証明書を発行した認証局(CA)を信頼先として定義し、APMが証明書の署名検証や失効確認を行うための基準となるプロファイル設定です。 事前にインポートしたCA証明書を Local Traffic > Profiles > SSL > Certificate Authority で割り当てて作成し、VPEの Machine Cert Auth エージェントに紐付けます。
 
 - Certificate Authority Profileを作成します。
 
@@ -117,4 +118,3 @@ IKEv2トンネル確立時には Client SSL Profile ではなく本ポリシー�
    :scale: 100%
    :align: center
 
-   
