@@ -73,25 +73,25 @@
 - 秘密キーがパスワードで保護されているので、パスワードを入力して、「次へ」ボタンを押します。 (OpenSSLで発行する際に指定したパスワードは「f5demo」です。)
 
 .. figure:: images/mod6-1-2-5.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - 「次へ」ボタンを押します。
 
 .. figure:: images/mod6-1-2-6.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - 「完了」ボタンを押します。
 
 .. figure:: images/mod6-1-2-7.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 - 以下のようにクライアント証明書が登録されます。クライアント証明書をダブルクリックすると、証明書の詳細が確認できます。
 
 .. figure:: images/mod6-1-2-8.png
-   :scale: 20%
+   :scale: 100%
    :align: center
 
 BIG-IPの設定
@@ -132,7 +132,7 @@ TMOS v21ではClient SSL Profile作成時にデフォルトでTLS1.3が有効化
 https://my.f5.com/manage/s/article/K03073775
 
 .. figure:: images/mod6-1-3-2-1.png
-   :scale: 30%
+   :scale: 100%
    :align: center
 
 .. figure:: images/mod6-1-3-2-2.png
